@@ -2,7 +2,7 @@
 
 set -e
 
-INSTALL_DIR="$HOME/.20-20-20"
+INSTALL_DIR="$HOME/Library/Application Support/20-20-20"
 PLIST_FILE="$HOME/Library/LaunchAgents/com.user.eyebreak.plist"
 
 echo "Uninstalling 20-20-20 Eye Break Reminder..."

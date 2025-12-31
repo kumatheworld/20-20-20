@@ -3,7 +3,7 @@
 set -e
 
 GITHUB_REPO="https://raw.githubusercontent.com/kumatheworld/20-20-20/main"
-INSTALL_DIR="$HOME/.20-20-20"
+INSTALL_DIR="$HOME/Library/Application Support/20-20-20"
 PLIST_FILE="$HOME/Library/LaunchAgents/com.user.eyebreak.plist"
 
 echo "Installing 20-20-20 Eye Break Reminder..."
